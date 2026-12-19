@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="jup_taq"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value="Sannin jup yamasa taqliqin while arqali qayta-qayta an&#305;qlaw"/>
+        <attribute name="saved" value="2026-12-19 03:08:44 PM"/>
+        <attribute name="created" value="OEp1cDE7RElHSVRBTF9VWjsyMDI2LTEyLTE5OzAzOjA0OjU4IFBNOzI0NzU="/>
+        <attribute name="edited" value="OEp1cDE7RElHSVRBTF9VWjsyMDI2LTEyLTE5OzAzOjA4OjQ0IFBNOzM7MjU4NA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, x" type="Integer" array="False" size=""/>
+            <declare name="d" type="String" array="False" size=""/>
+            <assign variable="d" expression="&quot;awa&quot;"/>
+            <while expression="d == &quot;awa&quot;">
+                <output expression="&quot;San kiriti&#324;:&quot;" newline="True"/>
+                <input variable="n"/>
+                <if expression="n &lt; 0">
+                    <then>
+                        <output expression="&quot;Bul san joq&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <assign variable="x" expression="n"/>
+                        <while expression="x &gt;= 2">
+                            <assign variable="x" expression="x - 2"/>
+                        </while>
+                        <if expression="x == 0">
+                            <then>
+                                <output expression="n &amp; &quot; san&#305; jup&quot;" newline="True"/>
+                            </then>
+                            <else>
+                                <output expression="n &amp; &quot; san&#305; taq&quot;" newline="True"/>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+                <output expression="&quot;Dawam etemiz be?&quot;" newline="True"/>
+                <input variable="d"/>
+            </while>
+            <output expression="&quot;Ba&#501;darlama tamamland&#305;.&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
